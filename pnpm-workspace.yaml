@@ -8,6 +8,6 @@ allowBuilds:
   lefthook: true
 
 overrides:
-  "@eslint/config-array>minimatch": 11.0.12
+  "@eslint/config-array>minimatch": 11.0.17
   "eslint>minimatch": 11.0.12
   "readdir-glob>minimatch": 11.0.12
